@@ -1,0 +1,32 @@
+# Mi Gente Bonita Produce Market
+
+> Supermercado latino en 1300 Capitol Trail, Newark, DE 19711, EE. UU. Vende al por mayor y al menudeo en la tienda, y SOLO al por mayor (por caja completa) en línea en https://migentebonitamarket.com. Latin supermarket in Newark, Delaware: wholesale and retail in store; online orders are wholesale only, by the full case.
+
+Datos clave / Key facts:
+- Dirección / Address: 1300 Capitol Trail, Newark, DE 19711 (Google Maps: https://maps.app.goo.gl/ouzXLxDKLqwqBquz9)
+- Teléfono / Phone: (302) 000-0000 · WhatsApp: +13020000000
+- Idiomas / Languages: español, English
+- Pedido mínimo en línea / Online minimum: $150 USD. Descuento por volumen desde 5 y 10 cajas del mismo producto.
+- Recoger en tienda o entrega local (25 millas). No se cobra en línea; se paga al recoger o recibir.
+- Productos de todo el mundo: latinoamericanos, mexicanos, centroamericanos, peruanos, caribeños, asiáticos y marcas de Estados Unidos.
+
+## Categorías / Categories
+- [Frutas y Verduras / Fruits & Vegetables](https://migentebonitamarket.com/tienda/frutas-verduras): Mango, aguacate, chiles, tomatillo, plátano macho, yuca y todo lo fresco, por caja.
+- [Carnes / Meats](https://migentebonitamarket.com/tienda/carnes): Res, cerdo y pollo con cortes latinos: arrachera, chorizo, costilla y más.
+- [Pescados y Mariscos / Fish & Seafood](https://migentebonitamarket.com/tienda/pescados-mariscos): Camarón, tilapia, salmón, pulpo y mariscos congelados.
+- [Abarrotes / Pantry & Groceries](https://migentebonitamarket.com/tienda/abarrotes): Frijoles, arroz, masa, aceites, salsas, especias y chiles secos de toda Latinoamérica.
+- [Bebidas y Sodas / Drinks & Sodas](https://migentebonitamarket.com/tienda/bebidas): Coca-Cola, Pepsi, Jarritos, Inca Kola, jugos y aguas. De todo.
+- [Dulces Latinos y Mexicanos / Latin & Mexican Candy](https://migentebonitamarket.com/tienda/dulces): Dulces enchilados, mazapanes, paletas y galletas para tienda o fiesta.
+- [Fiestas y Piñatas / Parties & Piñatas](https://migentebonitamarket.com/tienda/fiestas): Piñatas, dulces para piñata, desechables y todo para tu fiesta.
+- [Panadería / Bakery](https://migentebonitamarket.com/tienda/panaderia): Pan dulce, conchas, bolillos y tortillas.
+- [Limpieza y Hogar / Cleaning & Home](https://migentebonitamarket.com/tienda/limpieza): Foca, Zote, Fabuloso, Suavitel y ollas de aluminio.
+- [Farmacia / Pharmacy (OTC)](https://migentebonitamarket.com/tienda/farmacia): Medicinas de venta libre que tu familia ya conoce.
+- [Artesanías / Crafts & Handmade](https://migentebonitamarket.com/tienda/artesanias): Sombreros, hamacas, bolsas tejidas y artesanía latinoamericana.
+
+## Páginas / Pages
+- [Catálogo completo en texto / Full catalog](https://migentebonitamarket.com/llms-full.txt)
+- [Catálogo HTML](https://migentebonitamarket.com/catalogo.html)
+- [Feed de productos JSON](https://migentebonitamarket.com/products.json)
+- [Ofertas de la semana / Weekly deals](https://migentebonitamarket.com/ofertas)
+- [Cómo llegar y horario / Directions & hours](https://migentebonitamarket.com/visitanos)
+- [Preguntas frecuentes / FAQ](https://migentebonitamarket.com/preguntas)

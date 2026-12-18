@@ -1,0 +1,132 @@
+# Mi Gente Bonita Produce Market
+
+> Supermercado latino en 1300 Capitol Trail, Newark, DE 19711, EE. UU. Vende al por mayor y al menudeo en la tienda, y SOLO al por mayor (por caja completa) en línea en https://migentebonitamarket.com. Latin supermarket in Newark, Delaware: wholesale and retail in store; online orders are wholesale only, by the full case.
+
+Datos clave / Key facts:
+- Dirección / Address: 1300 Capitol Trail, Newark, DE 19711 (Google Maps: https://maps.app.goo.gl/ouzXLxDKLqwqBquz9)
+- Teléfono / Phone: (302) 000-0000 · WhatsApp: +13020000000
+- Idiomas / Languages: español, English
+- Pedido mínimo en línea / Online minimum: $150 USD. Descuento por volumen desde 5 y 10 cajas del mismo producto.
+- Recoger en tienda o entrega local (25 millas). No se cobra en línea; se paga al recoger o recibir.
+- Productos de todo el mundo: latinoamericanos, mexicanos, centroamericanos, peruanos, caribeños, asiáticos y marcas de Estados Unidos.
+
+## Categorías / Categories
+- [Frutas y Verduras / Fruits & Vegetables](https://migentebonitamarket.com/tienda/frutas-verduras): Mango, aguacate, chiles, tomatillo, plátano macho, yuca y todo lo fresco, por caja.
+- [Carnes / Meats](https://migentebonitamarket.com/tienda/carnes): Res, cerdo y pollo con cortes latinos: arrachera, chorizo, costilla y más.
+- [Pescados y Mariscos / Fish & Seafood](https://migentebonitamarket.com/tienda/pescados-mariscos): Camarón, tilapia, salmón, pulpo y mariscos congelados.
+- [Abarrotes / Pantry & Groceries](https://migentebonitamarket.com/tienda/abarrotes): Frijoles, arroz, masa, aceites, salsas, especias y chiles secos de toda Latinoamérica.
+- [Bebidas y Sodas / Drinks & Sodas](https://migentebonitamarket.com/tienda/bebidas): Coca-Cola, Pepsi, Jarritos, Inca Kola, jugos y aguas. De todo.
+- [Dulces Latinos y Mexicanos / Latin & Mexican Candy](https://migentebonitamarket.com/tienda/dulces): Dulces enchilados, mazapanes, paletas y galletas para tienda o fiesta.
+- [Fiestas y Piñatas / Parties & Piñatas](https://migentebonitamarket.com/tienda/fiestas): Piñatas, dulces para piñata, desechables y todo para tu fiesta.
+- [Panadería / Bakery](https://migentebonitamarket.com/tienda/panaderia): Pan dulce, conchas, bolillos y tortillas.
+- [Limpieza y Hogar / Cleaning & Home](https://migentebonitamarket.com/tienda/limpieza): Foca, Zote, Fabuloso, Suavitel y ollas de aluminio.
+- [Farmacia / Pharmacy (OTC)](https://migentebonitamarket.com/tienda/farmacia): Medicinas de venta libre que tu familia ya conoce.
+- [Artesanías / Crafts & Handmade](https://migentebonitamarket.com/tienda/artesanias): Sombreros, hamacas, bolsas tejidas y artesanía latinoamericana.
+
+## Páginas / Pages
+- [Catálogo completo en texto / Full catalog](https://migentebonitamarket.com/llms-full.txt)
+- [Catálogo HTML](https://migentebonitamarket.com/catalogo.html)
+- [Feed de productos JSON](https://migentebonitamarket.com/products.json)
+- [Ofertas de la semana / Weekly deals](https://migentebonitamarket.com/ofertas)
+- [Cómo llegar y horario / Directions & hours](https://migentebonitamarket.com/visitanos)
+- [Preguntas frecuentes / FAQ](https://migentebonitamarket.com/preguntas)
+
+## Catálogo mayorista / Wholesale catalog (precios por caja en USD, sujetos a cambio)
+
+### Frutas y Verduras / Fruits & Vegetables
+- Mango Ataulfo / Ataulfo Mango — Fresco — caja de 16 piezas — $18.99 por caja — SKU MGB-1001 — disponible / in stock — https://migentebonitamarket.com/producto/ataulfo-mango
+- Aguacate Hass / Hass Avocado — Fresco — caja de 48 piezas (48 ct) — $42.00 por caja — SKU MGB-1002 — disponible / in stock — https://migentebonitamarket.com/producto/hass-avocado
+- Tomate Roma / Roma Tomato — Fresco — caja de 25 lb — $27.50 por caja — SKU MGB-1003 — disponible / in stock — https://migentebonitamarket.com/producto/roma-tomato
+- Tomatillo Verde / Green Tomatillo — Fresco — caja de 25 lb — $31.00 por caja — SKU MGB-1004 — disponible / in stock — https://migentebonitamarket.com/producto/green-tomatillo
+- Chile Serrano / Serrano Pepper — Fresco — caja de 10 lb — $14.90 por caja — SKU MGB-1005 — disponible / in stock — https://migentebonitamarket.com/producto/serrano-pepper
+- Plátano Macho / Green Plantain — Fresco — caja de 50 lb — $29.00 por caja — SKU MGB-1006 — disponible / in stock — https://migentebonitamarket.com/producto/green-plantain
+- Limón Persa / Persian Lime — Fresco — caja de 40 lb — $34.00 por caja — SKU MGB-1007 — disponible / in stock — https://migentebonitamarket.com/producto/persian-lime
+- Yuca / Cassava (Yuca) — Fresco — caja de 40 lb — $36.00 por caja — SKU MGB-1008 — disponible / in stock — https://migentebonitamarket.com/producto/cassava-yuca
+
+### Carnes / Meats
+- Arrachera Marinada / Marinated Skirt Steak — Carnicería MGB — caja de 10 lb — $79.90 por caja — SKU MGB-1009 — disponible / in stock — https://migentebonitamarket.com/producto/marinated-skirt-steak
+- Chorizo Mexicano / Mexican Chorizo — Carnicería MGB — caja de 10 lb — $39.50 por caja — SKU MGB-1010 — disponible / in stock — https://migentebonitamarket.com/producto/mexican-chorizo
+- Pollo Entero / Whole Chicken — Carnicería MGB — caja de 12 piezas — $64.00 por caja — SKU MGB-1011 — disponible / in stock — https://migentebonitamarket.com/producto/whole-chicken
+- Costilla de Cerdo / Pork Spare Ribs — Carnicería MGB — caja de 20 lb — $58.00 por caja — SKU MGB-1012 — disponible / in stock — https://migentebonitamarket.com/producto/pork-spare-ribs
+
+### Pescados y Mariscos / Fish & Seafood
+- Camarón Congelado 21/25 / Frozen Shrimp 21/25 — Mar Azul — caja de 10 bolsas 2 lb — $119.00 por caja — SKU MGB-1013 — disponible / in stock — https://migentebonitamarket.com/producto/frozen-shrimp-21-25
+- Filete de Tilapia / Tilapia Fillet — Mar Azul — caja de 10 lb — $42.00 por caja — SKU MGB-1014 — disponible / in stock — https://migentebonitamarket.com/producto/tilapia-fillet
+- Pulpo Congelado / Frozen Octopus — Mar Azul — caja de 10 lb — $89.00 por caja — SKU MGB-1015 — disponible / in stock — https://migentebonitamarket.com/producto/frozen-octopus
+- Mezcla de Mariscos / Seafood Mix — Mar Azul — caja de 12 bolsas 1 lb — $54.00 por caja — SKU MGB-1016 — disponible / in stock — https://migentebonitamarket.com/producto/seafood-mix
+
+### Abarrotes / Pantry & Groceries
+- Frijol Negro Goya / Goya Black Beans — Goya — caja de 24 latas 15.5 oz — $26.40 por caja — SKU MGB-1017 — disponible / in stock — https://migentebonitamarket.com/producto/goya-black-beans
+- Harina de Maíz Maseca / Maseca Corn Flour — Maseca — caja de 10 bolsas 4.4 lb — $34.90 por caja — SKU MGB-1018 — disponible / in stock — https://migentebonitamarket.com/producto/maseca-corn-flour
+- Arroz Grano Largo / Long Grain Rice — Goya — caja de 8 bolsas 5 lb — $39.00 por caja — SKU MGB-1019 — disponible / in stock — https://migentebonitamarket.com/producto/long-grain-rice
+- Chiles Jalapeños La Costeña / La Costeña Jalapeños — La Costeña — caja de 12 latas 26 oz — $33.00 por caja — SKU MGB-1020 — disponible / in stock — https://migentebonitamarket.com/producto/la-costena-jalapenos
+- Salsa Valentina / Valentina Hot Sauce — Valentina — caja de 24 botellas 12.5 oz — $28.80 por caja — SKU MGB-1021 — disponible / in stock — https://migentebonitamarket.com/producto/valentina-hot-sauce
+- Aceite Mazola Maíz / Mazola Corn Oil — Mazola — caja de 6 galones — $59.00 por caja — SKU MGB-1022 — disponible / in stock — https://migentebonitamarket.com/producto/mazola-corn-oil
+- Café La Llave / Café La Llave Espresso — La Llave — caja de 12 latas 10 oz — $66.00 por caja — SKU MGB-1023 — disponible / in stock — https://migentebonitamarket.com/producto/cafe-la-llave-espresso
+- Chocolate Abuelita / Abuelita Hot Chocolate — Nestlé — caja de 12 cajas 19 oz — $71.00 por caja — SKU MGB-1024 — disponible / in stock — https://migentebonitamarket.com/producto/abuelita-hot-chocolate
+- Sal Morton / Morton Salt — Morton — caja de 24 paquetes 26 oz — $22.00 por caja — SKU MGB-1025 — disponible / in stock — https://migentebonitamarket.com/producto/morton-salt
+- Sopa Instantánea Maruchan / Maruchan Ramen — Maruchan — caja de 24 paquetes — $7.90 por caja — SKU MGB-1026 — disponible / in stock — https://migentebonitamarket.com/producto/maruchan-ramen
+
+### Bebidas y Sodas / Drinks & Sodas
+- Coca-Cola Mexicana 355 ml / Mexican Coca-Cola 355 ml — Coca-Cola — caja de 24 botellas de vidrio — $36.00 por caja — SKU MGB-1027 — disponible / in stock — https://migentebonitamarket.com/producto/mexican-coca-cola-355-ml
+- Pepsi 12 oz / Pepsi 12 oz Cans — Pepsi — caja de 24 latas — $17.50 por caja — SKU MGB-1028 — disponible / in stock — https://migentebonitamarket.com/producto/pepsi-12-oz-cans
+- Jarritos Surtido / Jarritos Assorted — Jarritos — caja de 24 botellas 12.5 oz — $27.00 por caja — SKU MGB-1029 — disponible / in stock — https://migentebonitamarket.com/producto/jarritos-assorted
+- Inca Kola / Inca Kola — Inca Kola — caja de 12 botellas 500 ml — $21.00 por caja — SKU MGB-1030 — disponible / in stock — https://migentebonitamarket.com/producto/inca-kola
+- Jugo de Sandía 100% / 100% Watermelon Juice — Vinut — caja de 24 latas 16 oz — $31.00 por caja — SKU MGB-1031 — disponible / in stock — https://migentebonitamarket.com/producto/100-watermelon-juice
+- Agua Topo Chico / Topo Chico Mineral Water — Topo Chico — caja de 24 botellas 12 oz — $32.00 por caja — SKU MGB-1032 — disponible / in stock — https://migentebonitamarket.com/producto/topo-chico-mineral-water
+
+### Dulces Latinos y Mexicanos / Latin & Mexican Candy
+- Pulparindo / Pulparindo Tamarind Candy — De la Rosa — caja de 120 piezas — $21.00 por caja — SKU MGB-1033 — disponible / in stock — https://migentebonitamarket.com/producto/pulparindo-tamarind-candy
+- Mazapán De la Rosa / De la Rosa Mazapán — De la Rosa — caja de 120 piezas — $24.00 por caja — SKU MGB-1034 — disponible / in stock — https://migentebonitamarket.com/producto/de-la-rosa-mazapan
+- Paletas Vero Mango / Vero Mango Lollipops — Vero — caja de 120 piezas — $19.50 por caja — SKU MGB-1035 — disponible / in stock — https://migentebonitamarket.com/producto/vero-mango-lollipops
+- Galletas Marías / Marías Cookies — Gamesa — caja de 20 paquetes — $25.00 por caja — SKU MGB-1036 — disponible / in stock — https://migentebonitamarket.com/producto/marias-cookies
+
+### Fiestas y Piñatas / Parties & Piñatas
+- Piñata Estrella Clásica / Classic Star Piñata — Hecho a mano — caja de 6 piezas — $84.00 por caja — SKU MGB-1037 — disponible / in stock — https://migentebonitamarket.com/producto/classic-star-pinata
+- Mezcla de Dulces para Piñata / Piñata Candy Mix — Ricolino — caja de 6 bolsas 5 lb — $72.00 por caja — SKU MGB-1038 — disponible / in stock — https://migentebonitamarket.com/producto/pinata-candy-mix
+- Platos Desechables 10" / 10" Disposable Plates — Party Pro — caja de 10 paquetes de 50 — $38.00 por caja — SKU MGB-1039 — disponible / in stock — https://migentebonitamarket.com/producto/10-disposable-plates
+
+### Panadería / Bakery
+- Tortilla de Maíz / Corn Tortillas — El Sombrero — caja de 12 paquetes 80 ct — $30.00 por caja — SKU MGB-1040 — disponible / in stock — https://migentebonitamarket.com/producto/corn-tortillas
+- Conchas Bimbo / Bimbo Conchas — Bimbo — caja de 12 paquetes — $33.00 por caja — SKU MGB-1041 — disponible / in stock — https://migentebonitamarket.com/producto/bimbo-conchas
+
+### Limpieza y Hogar / Cleaning & Home
+- Detergente Foca 5 kg / Foca Laundry Detergent 5 kg — Foca — caja de 4 bolsas — $49.00 por caja — SKU MGB-1042 — disponible / in stock — https://migentebonitamarket.com/producto/foca-laundry-detergent-5-kg
+- Jabón Zote Rosa / Zote Pink Laundry Soap — Zote — caja de 25 barras 14 oz — $32.00 por caja — SKU MGB-1043 — disponible / in stock — https://migentebonitamarket.com/producto/zote-pink-laundry-soap
+- Fabuloso Lavanda / Fabuloso Lavender — Fabuloso — caja de 6 botellas 56 oz — $27.00 por caja — SKU MGB-1044 — disponible / in stock — https://migentebonitamarket.com/producto/fabuloso-lavender
+- Olla de Aluminio 40 qt / 40 qt Aluminum Pot — La Madrileña — caja de 2 piezas — $69.00 por caja — SKU MGB-1045 — disponible / in stock — https://migentebonitamarket.com/producto/40-qt-aluminum-pot
+
+### Farmacia / Pharmacy (OTC)
+- Vick VapoRub 50 g / Vicks VapoRub 50 g — Vicks — caja de 12 frascos — $45.00 por caja — SKU MGB-1046 — disponible / in stock — https://migentebonitamarket.com/producto/vicks-vaporub-50-g
+- Alka-Seltzer Original / Alka-Seltzer Original — Bayer — caja de 12 cajas 12 ct — $48.00 por caja — SKU MGB-1047 — disponible / in stock — https://migentebonitamarket.com/producto/alka-seltzer-original
+
+### Artesanías / Crafts & Handmade
+- Sombrero Artesanal / Handmade Sombrero — Artesanal — caja de 6 piezas — $90.00 por caja — SKU MGB-1048 — disponible / in stock — https://migentebonitamarket.com/producto/handmade-sombrero
+- Hamaca Tejida / Woven Hammock — Artesanal — caja de 4 piezas — $112.00 por caja — SKU MGB-1049 — disponible / in stock — https://migentebonitamarket.com/producto/woven-hammock
+- Bolsa Tejida / Woven Tote Bag — Artesanal — caja de 10 piezas — $95.00 por caja — SKU MGB-1050 — disponible / in stock — https://migentebonitamarket.com/producto/woven-tote-bag
+
+## Preguntas frecuentes / FAQ
+- ¿Venden al público o solo al por mayor?
+  En la tienda de Newark vendemos al por mayor y al menudeo. En línea vendemos solo al por mayor, por caja completa.
+- Do you sell retail or only wholesale?
+  At our Newark store we sell both wholesale and retail. Online we sell wholesale only, by the full case.
+- ¿Hay un pedido mínimo?
+  Sí. El pedido mínimo en línea es de 150 USD. Cada producto se vende por caja.
+- Is there a minimum order?
+  Yes. The online minimum order is $150. Every product is sold by the case.
+- ¿Dónde están ubicados?
+  En 1300 Capitol Trail, Newark, DE 19711, con estacionamiento amplio.
+- Where are you located?
+  At 1300 Capitol Trail, Newark, DE 19711, with plenty of parking.
+- ¿Hacen entregas?
+  Sí, entregamos en un radio de 25 millas desde Newark. Gratis en pedidos mayores a 500 USD.
+- Do you deliver?
+  Yes, we deliver within 25 miles of Newark. Free on orders over $500.
+- ¿Tienen descuentos por volumen?
+  Sí. Desde 5 cajas del mismo producto obtienes descuento automático, y más desde 10 cajas.
+- Do you offer volume discounts?
+  Yes. From 5 cases of the same product you get an automatic discount, and more from 10 cases.
+- ¿Qué productos tienen?
+  Productos de todo el mundo: latinoamericanos, mexicanos, centroamericanos, peruanos, caribeños, asiáticos y marcas locales de Estados Unidos.
+- What products do you carry?
+  Products from all over the world: Latin American, Mexican, Central American, Peruvian, Caribbean, Asian and local US brands.

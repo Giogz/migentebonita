@@ -1,0 +1,15 @@
+{
+  "name": "Mi Gente Bonita Produce Market",
+  "short_name": "Mi Gente Bonita",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf7ef",
+  "theme_color": "#0d3b29",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
