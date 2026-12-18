@@ -85,6 +85,16 @@ export const useShop = create(
     }),
     {
       name: 'mgb-store-v1',
+      version: 2,
+      // v1 → v2: el sitio pasa de "solo mayoreo" a "supermercado para todos + pedidos por caja en línea".
+      // Solo se reemplazan los textos de portada que sigan con el valor viejo de fábrica; productos, ofertas y pedidos no se tocan.
+      migrate: (state) => {
+        const keys = ['announceEs', 'announceEn', 'heroTitleEs', 'heroTitleEn', 'heroSubEs', 'heroSubEn']
+        const looksOld = (v) => typeof v === 'string' && /(al por mayor|wholesale|por caja\.$|by the case\.$)/i.test(v)
+        if (state?.settings) keys.forEach((k) => { if (looksOld(state.settings[k])) state.settings[k] = seedSettings[k] })
+        if (Array.isArray(state?.offers)) state.offers = state.offers.map((o) => (o.titleEs === 'Limpieza al mayor' ? { ...o, titleEs: 'Limpieza por caja', titleEn: 'Cleaning by the case' } : o))
+        return state
+      },
       storage: createJSONStorage(() => safeStorage),
       partialize: (s) => ({ lang: s.lang, products: s.products, offers: s.offers, settings: s.settings, orders: s.orders, cart: s.cart, adminPin: s.adminPin }),
     },

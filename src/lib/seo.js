@@ -18,7 +18,7 @@ function setLink(rel, href, extra = {}) {
 export function useSeo({ title, description, path = '/', image = '/img/storefront.webp', jsonLd }) {
   const lang = useShop((s) => s.lang)
   useEffect(() => {
-    const full = title ? `${title} | ${SITE.short}` : `${SITE.name} | ${lang === 'en' ? 'Latin supermarket & wholesale in Newark, DE' : 'Supermercado latino al por mayor en Newark, DE'}`
+    const full = title ? `${title} | ${SITE.short}` : `${SITE.name} | ${lang === 'en' ? 'Latin supermarket in Newark, DE' : 'Supermercado latino en Newark, DE'}`
     document.title = full
     const url = SITE.url + path
     setMeta('name', 'description', description)
@@ -55,7 +55,6 @@ export const productLd = (p, price, lang) => ({
     availability: p.stock > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
     eligibleQuantity: { '@type': 'QuantitativeValue', minValue: p.minCases || 1, unitText: 'case' },
     businessFunction: 'http://purl.org/goodrelations/v1#Sell',
-    eligibleCustomerType: 'http://purl.org/goodrelations/v1#Business',
     seller: { '@id': `${SITE.url}/#store` },
     url: `${SITE.url}/producto/${p.slug}`,
   },

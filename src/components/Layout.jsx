@@ -99,6 +99,7 @@ function CartDrawer() {
           <div className="rounded-2xl bg-white p-3 ring-1 ring-black/5">
             <div className="flex justify-between text-xs font-semibold"><span>{t('minOrder')}: {money(min)}</span>{subtotal < min ? <span className="text-chile-600">{t('missing')} {money(min - subtotal)}</span> : <span className="text-selva-600">✓</span>}</div>
             <div className="mt-2 h-2 overflow-hidden rounded-full bg-black/5"><div className="h-full rounded-full bg-gradient-to-r from-mango-400 to-selva-500 transition-all" style={{ width: `${pct}%` }} /></div>
+            <p className="mt-2 text-[11px] text-black/50">{t('storeNote')}</p>
           </div>
         </div>
         <div className="flex-1 space-y-3 overflow-y-auto px-5 py-4">

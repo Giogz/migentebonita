@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
-import { ArrowLeft, Check, ShoppingBasket, SlidersHorizontal, Package, Truck, Store, MessageCircle, BadgePercent } from 'lucide-react'
+import { ArrowLeft, Check, ShoppingBasket, SlidersHorizontal, Package, Truck, Store, MessageCircle, BadgePercent, Info } from 'lucide-react'
 import { useShop, priceFor, cartSummary } from '../store/useShop'
 import { useT, money } from '../i18n'
 import { img, ProductCard, ProductArt, QtyStepper, flag } from '../components/ui'
@@ -34,8 +34,8 @@ export function Catalog() {
 
   const catName = c ? L({ es: c.es, en: c.en }) : t('shop')
   useSeo({
-    title: c ? `${catName} ${lang === 'en' ? 'wholesale' : 'al por mayor'}` : (lang === 'en' ? 'Wholesale Latin groceries by the case' : 'Abarrotes latinos al por mayor por caja'),
-    description: c ? `${LK(c, 'desc')} Mi Gente Bonita Market, Newark, DE.` : (lang === 'en' ? 'Shop Latin and Mexican groceries wholesale by the case in Newark, DE.' : 'Compra abarrotes latinos y mexicanos al por mayor por caja en Newark, DE.'),
+    title: c ? `${catName} ${lang === 'en' ? 'by the case' : 'por caja'}` : (lang === 'en' ? 'Latin groceries by the case' : 'Abarrotes latinos por caja'),
+    description: c ? `${LK(c, 'desc')} Mi Gente Bonita Market, Newark, DE.` : (lang === 'en' ? 'Order Latin and Mexican groceries by the case online and pick them up in Newark, DE. In store we sell by the unit too.' : 'Pide abarrotes latinos y mexicanos por caja en línea y recógelos en Newark, DE. En la tienda también vendemos por unidad.'),
     path: c ? `/tienda/${c.id}` : '/tienda',
     jsonLd: {
       '@context': 'https://schema.org', '@type': 'ItemList', name: catName,
@@ -50,7 +50,7 @@ export function Catalog() {
         <div className="absolute inset-0 bg-gradient-to-r from-selva-950 via-selva-950/80 to-transparent" />
         <div className="container-x relative py-14">
           <nav className="text-sm text-white/60"><Link to="/">{lang === 'en' ? 'Home' : 'Inicio'}</Link> / <Link to="/tienda">{t('shop')}</Link>{c && <> / {catName}</>}</nav>
-          <h1 className="mt-3 text-4xl font-extrabold sm:text-5xl">{c ? <>{c.emoji} {catName}</> : (lang === 'en' ? 'Wholesale catalog' : 'Catálogo mayorista')}</h1>
+          <h1 className="mt-3 text-4xl font-extrabold sm:text-5xl">{c ? <>{c.emoji} {catName}</> : (lang === 'en' ? 'Order by the case' : 'Pedidos por caja')}</h1>
           <p className="mt-3 max-w-2xl text-white/70">{c ? LK(c, 'desc') : t('onlineWholesale')}</p>
         </div>
       </section>
@@ -61,6 +61,7 @@ export function Catalog() {
         </div>
       </div>
       <section className="container-x py-8">
+        <p className="mb-6 flex items-start gap-2 rounded-2xl bg-mango-300/40 p-4 text-sm font-semibold"><Info size={18} className="mt-0.5 shrink-0" /> {t('storeNote')}</p>
         <div className="mb-6 flex flex-wrap items-center gap-3">
           <p className="font-semibold">{list.length} {t('results')}{q && <> · “{q}” <button className="text-chile-500" onClick={() => setSp({})}>×</button></>}</p>
           <label className="ml-auto flex items-center gap-2 text-sm"><input type="checkbox" checked={onlyOffers} onChange={(e) => setOnlyOffers(e.target.checked)} className="accent-chile-500" /> <BadgePercent size={16} /> {t('onlyOffers')}</label>
@@ -126,7 +127,8 @@ export function Product() {
               : <button disabled={p.stock <= 0} onClick={() => { add(p.id, p.minCases || 1); openCart(true) }} className="btn-primary px-8 py-4 text-base"><ShoppingBasket size={20} /> {t('addCase')}</button>}
             <span className={`chip px-3 py-2 ${p.stock > 10 ? 'bg-selva-100 text-selva-800' : p.stock > 0 ? 'bg-mango-300 text-tinta' : 'bg-chile-500 text-white'}`}>{p.stock > 0 ? <><Check size={14} /> {p.stock} {t('inStock')}</> : t('outStock')}</span>
           </div>
-          <p className="mt-8 text-lg leading-relaxed text-black/70">{L(p.desc)}</p>
+          <p className="mt-4 flex items-start gap-2 text-sm text-black/60"><Info size={16} className="mt-0.5 shrink-0" /> {t('storeNote')}</p>
+          <p className="mt-6 text-lg leading-relaxed text-black/70">{L(p.desc)}</p>
           <ul className="mt-6 grid gap-2 text-sm sm:grid-cols-3">
             <li className="flex items-center gap-2 rounded-xl bg-white p-3 ring-1 ring-black/5"><Package size={16} className="text-selva-600" /> {t('byCase')}</li>
             <li className="flex items-center gap-2 rounded-xl bg-white p-3 ring-1 ring-black/5"><Store size={16} className="text-selva-600" /> {t('pickup')}</li>
@@ -146,7 +148,7 @@ export function Offers() {
   const { t, lang } = useT()
   const { products, offers } = useShop()
   const list = products.filter((p) => p.active && priceFor(p, offers).offer)
-  useSeo({ title: lang === 'en' ? 'Wholesale deals this week' : 'Ofertas mayoristas de la semana', description: lang === 'en' ? 'Weekly wholesale deals on Latin groceries, produce, seafood and party supplies in Newark, DE.' : 'Ofertas semanales al por mayor en abarrotes latinos, frutas, mariscos y fiestas en Newark, DE.', path: '/ofertas' })
+  useSeo({ title: lang === 'en' ? 'Deals of the week' : 'Ofertas de la semana', description: lang === 'en' ? 'Weekly deals on Latin groceries, produce, seafood and party supplies in Newark, DE.' : 'Ofertas semanales en abarrotes latinos, frutas, mariscos y fiestas en Newark, DE.', path: '/ofertas' })
   return (
     <>
       <section className="relative overflow-hidden bg-chile-500 text-white">
@@ -163,13 +165,13 @@ export function Checkout() {
   const st = useShop()
   const { items, subtotal, volumeSaved } = cartSummary(st)
   const s = st.settings
-  const [f, setF] = useState({ business: '', name: '', phone: '', email: '', type: 'tienda', fulfillment: 'pickup', address: '', notes: '' })
+  const [f, setF] = useState({ business: '', name: '', phone: '', email: '', type: 'familia', fulfillment: 'pickup', address: '', notes: '' })
   const [done, setDone] = useState(null)
   useSeo({ title: t('orderTitle'), description: t('noPay'), path: '/pedido' })
   const fee = f.fulfillment === 'delivery' && subtotal < s.freeDeliveryOver ? s.deliveryFee : 0
   const total = subtotal + fee
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
-  const waText = (id) => encodeURIComponent(`Pedido ${id}\n${f.business} – ${f.name} (${f.phone})\n${items.map((i) => `• ${i.qty} × ${i.p.name.es} (${i.p.sku})`).join('\n')}\nTotal est.: ${money(total)}\n${f.fulfillment === 'pickup' ? 'Recoger en tienda' : 'Entrega: ' + f.address}`)
+  const waText = (id) => encodeURIComponent(`Pedido ${id}\n${f.business ? f.business + ' – ' : ''}${f.name} (${f.phone})\n${items.map((i) => `• ${i.qty} × ${i.p.name.es} (${i.p.sku})`).join('\n')}\nTotal est.: ${money(total)}\n${f.fulfillment === 'pickup' ? 'Recoger en tienda' : 'Entrega: ' + f.address}`)
 
   if (done) return (
     <section className="container-x grid min-h-[60vh] place-items-center py-16 text-center">
@@ -197,13 +199,13 @@ export function Checkout() {
       <form onSubmit={submit} className="mt-8 grid gap-8 lg:grid-cols-[1.4fr_1fr]">
         <div className="card space-y-5 p-6 sm:p-8">
           <div className="grid gap-4 sm:grid-cols-2">
-            <label><span className="label">{t('business')}</span><input required value={f.business} onChange={set('business')} className="input" autoComplete="organization" /></label>
+            <label><span className="label">{t('business')}</span><input value={f.business} onChange={set('business')} className="input" autoComplete="organization" /></label>
             <label><span className="label">{t('contact')}</span><input required value={f.name} onChange={set('name')} className="input" autoComplete="name" /></label>
             <label><span className="label">{t('phone')}</span><input required type="tel" value={f.phone} onChange={set('phone')} className="input" autoComplete="tel" /></label>
             <label><span className="label">{t('email')}</span><input type="email" value={f.email} onChange={set('email')} className="input" autoComplete="email" /></label>
           </div>
           <label className="block"><span className="label">{t('bizType')}</span>
-            <select value={f.type} onChange={set('type')} className="input"><option value="tienda">{t('bodegas')}</option><option value="restaurante">{t('restaurants')}</option><option value="evento">{t('events')}</option><option value="organizacion">{t('churches')}</option><option value="familia">{lang === 'en' ? 'Family / personal' : 'Familia / personal'}</option></select>
+            <select value={f.type} onChange={set('type')} className="input"><option value="familia">{t('families')}</option><option value="tienda">{t('bodegas')}</option><option value="restaurante">{t('restaurants')}</option><option value="evento">{t('events')}</option><option value="organizacion">{t('churches')}</option></select>
           </label>
           <div className="grid gap-3 sm:grid-cols-2">
             {[['pickup', Store, t('pickup')], ['delivery', Truck, t('delivery')]].map(([v, Icon, l]) => (
@@ -250,7 +252,7 @@ export function Visit() {
 
 export function Faq() {
   const { t, lang } = useT()
-  useSeo({ title: t('faqTitle'), description: lang === 'en' ? 'Answers about wholesale orders, minimums, delivery and location of Mi Gente Bonita Market in Newark, DE.' : 'Respuestas sobre pedidos al por mayor, mínimos, entregas y ubicación de Mi Gente Bonita Market en Newark, DE.', path: '/preguntas' })
+  useSeo({ title: t('faqTitle'), description: lang === 'en' ? 'Answers about shopping in store, case orders online, minimums, delivery and location of Mi Gente Bonita Market in Newark, DE.' : 'Respuestas sobre compras en tienda, pedidos por caja en línea, mínimos, entregas y ubicación de Mi Gente Bonita Market en Newark, DE.', path: '/preguntas' })
   return <section className="container-x max-w-3xl py-14"><h1 className="mb-8 text-5xl font-extrabold">{t('faqTitle')}</h1><FaqList /></section>
 }
 

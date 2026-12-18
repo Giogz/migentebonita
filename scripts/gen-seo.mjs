@@ -60,12 +60,13 @@ Sitemap: ${U}/sitemap.xml
 // llms.txt (estándar llmstxt.org) + versión completa con todo el catálogo
 const llms = `# Mi Gente Bonita Produce Market
 
-> Supermercado latino en ${addr}, EE. UU. Vende al por mayor y al menudeo en la tienda, y SOLO al por mayor (por caja completa) en línea en ${U}. Latin supermarket in Newark, Delaware: wholesale and retail in store; online orders are wholesale only, by the full case.
+> Supermercado latino abierto a todo el público en ${addr}, EE. UU. En la tienda cualquier persona compra lo que necesite, por unidad, por libra o por docena. En línea (${U}) se hacen pedidos por caja completa para recoger o recibir. Latin supermarket in Newark, Delaware, open to everyone: buy any amount in store; online orders are by the full case.
 
 Datos clave / Key facts:
 - Dirección / Address: ${addr} (Google Maps: ${settings.mapsUrl})
 - Teléfono / Phone: ${settings.phone} · WhatsApp: +${settings.whatsapp}
 - Idiomas / Languages: español, English
+- En tienda no hay compra mínima / No minimum in store.
 - Pedido mínimo en línea / Online minimum: $${settings.minOrder} USD. Descuento por volumen desde 5 y 10 cajas del mismo producto.
 - Recoger en tienda o entrega local (${settings.deliveryRadius} millas). No se cobra en línea; se paga al recoger o recibir.
 - Productos de todo el mundo: latinoamericanos, mexicanos, centroamericanos, peruanos, caribeños, asiáticos y marcas de Estados Unidos.
@@ -83,7 +84,7 @@ ${categories.map((c) => `- [${c.es} / ${c.en}](${U}/tienda/${c.id}): ${c.descEs}
 `
 w('llms.txt', llms)
 w('llms-full.txt', `${llms}
-## Catálogo mayorista / Wholesale catalog (precios por caja en USD, sujetos a cambio)
+## Pedidos por caja en línea / Online case catalog (precios por caja en USD, sujetos a cambio; en tienda también por unidad)
 ${categories.map((c) => {
   const ps = live.filter((p) => p.category === c.id)
   if (!ps.length) return ''
@@ -96,20 +97,20 @@ ${faqs.map((f) => `- ${f.qEs}\n  ${faqA(f.aEs)}\n- ${f.qEn}\n  ${faqA(f.aEn)}`).
 
 // feed JSON (útil para Google Merchant / agentes)
 w('products.json', JSON.stringify({
-  store: { name: SITE.name, url: U, address: addr, phone: settings.phone, onlineSales: 'wholesale-only (by the case)', currency: 'USD', minOrder: settings.minOrder },
+  store: { name: SITE.name, url: U, address: addr, phone: settings.phone, inStore: 'retail, open to everyone', onlineSales: 'full cases only', currency: 'USD', minOrder: settings.minOrder },
   updated: today,
   products: live.map((p) => ({ sku: p.sku, name_es: p.name.es, name_en: p.name.en, brand: p.brand, category: catName(p.category)?.en, case_qty: p.caseQty, unit: p.unit.en, case_price: p.casePrice, price_per_unit: +(p.casePrice / p.caseQty).toFixed(2), availability: p.stock > 0 ? 'in_stock' : 'out_of_stock', origin: p.origin || null, url: `${U}/producto/${p.slug}` })),
 }, null, 2))
 
 // catálogo HTML estático (rastreable sin JavaScript)
-const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Catálogo mayorista Mi Gente Bonita', itemListElement: live.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Product', name: p.name.es, alternateName: p.name.en, sku: p.sku, brand: { '@type': 'Brand', name: p.brand }, url: `${U}/producto/${p.slug}`, offers: { '@type': 'Offer', price: p.casePrice.toFixed(2), priceCurrency: 'USD', availability: p.stock > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', eligibleCustomerType: 'http://purl.org/goodrelations/v1#Business' } } })) }
+const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Pedidos por caja Mi Gente Bonita', itemListElement: live.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Product', name: p.name.es, alternateName: p.name.en, sku: p.sku, brand: { '@type': 'Brand', name: p.brand }, url: `${U}/producto/${p.slug}`, offers: { '@type': 'Offer', price: p.casePrice.toFixed(2), priceCurrency: 'USD', availability: p.stock > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', eligibleCustomerType: 'http://purl.org/goodrelations/v1#Business' } } })) }
 w('catalogo.html', `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Catálogo mayorista | Mi Gente Bonita Produce Market, Newark DE</title>
-<meta name="description" content="Catálogo completo al por mayor por caja de Mi Gente Bonita Produce Market, supermercado latino en ${esc(addr)}.">
+<title>Catálogo por caja | Mi Gente Bonita Produce Market, Newark DE</title>
+<meta name="description" content="Catálogo de pedidos por caja de Mi Gente Bonita Produce Market, supermercado latino abierto para todos en ${esc(addr)}.">
 <link rel="canonical" href="${U}/catalogo.html"><script type="application/ld+json">${JSON.stringify(ld)}</script>
 <style>body{font-family:system-ui,sans-serif;max-width:960px;margin:auto;padding:24px;color:#10201a;background:#fbf7ef}h1{color:#0d3b29}h2{margin-top:32px;color:#167d4e}table{width:100%;border-collapse:collapse;background:#fff}td,th{padding:8px;border-bottom:1px solid #eee;text-align:left;font-size:14px}a{color:#d42620}</style></head><body>
-<h1>Mi Gente Bonita Produce Market — Catálogo mayorista / Wholesale catalog</h1>
-<p>${esc(addr)} · ${esc(settings.phone)} · <a href="${U}/">Comprar en línea / Shop online</a>. Venta en línea solo por caja (mayoreo). Pedido mínimo $${settings.minOrder}.</p>
+<h1>Mi Gente Bonita Produce Market — Pedidos por caja / Case orders</h1>
+<p>${esc(addr)} · ${esc(settings.phone)} · <a href="${U}/">Comprar en línea / Shop online</a>. Supermercado abierto para todos: en tienda se compra por unidad o por libra; en línea, por caja completa (pedido mínimo $${settings.minOrder}).</p>
 ${categories.map((c) => { const ps = live.filter((p) => p.category === c.id); return ps.length ? `<h2 id="${c.id}">${c.emoji} ${esc(c.es)} / ${esc(c.en)}</h2><p>${esc(c.descEs)}</p><table><tr><th>Producto / Product</th><th>Marca</th><th>Caja</th><th>Precio por caja</th></tr>${ps.map((p) => `<tr><td><a href="${U}/producto/${p.slug}">${esc(p.name.es)}</a><br><small>${esc(p.name.en)}</small></td><td>${esc(p.brand)}</td><td>${p.caseQty} ${esc(p.unit.es)}</td><td>$${p.casePrice.toFixed(2)}</td></tr>`).join('')}</table>` : '' }).join('')}
 </body></html>`)
 

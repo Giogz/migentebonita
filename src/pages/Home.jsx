@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight, MapPin, Clock, Phone, ShoppingBasket, Send, Truck, Store, UtensilsCrossed, PartyPopper, Church, ChevronDown, BadgePercent, Sparkles } from 'lucide-react'
+import { ArrowRight, MapPin, Clock, Phone, ShoppingBasket, Send, Truck, Store, UtensilsCrossed, PartyPopper, House, ChevronDown, BadgePercent, Sparkles, Package, Check } from 'lucide-react'
 import { useMemo } from 'react'
 import { useShop, priceFor } from '../store/useShop'
 import { useT, money } from '../i18n'
@@ -66,8 +66,8 @@ export default function Home() {
 
   useSeo({
     description: lang === 'en'
-      ? 'Latin supermarket in Newark, DE. Wholesale by the case online: produce, meats, seafood, Mexican & Latin groceries, Coca-Cola, Pepsi, candy, piñatas. 1300 Capitol Trail.'
-      : 'Supermercado latino en Newark, DE. Venta al por mayor por caja en línea: frutas, carnes, mariscos, abarrotes mexicanos y latinos, Coca-Cola, Pepsi, dulces y piñatas. 1300 Capitol Trail.',
+      ? 'Latin supermarket in Newark, DE, open to everyone: fresh produce, butcher, seafood, Mexican & Latin groceries, Coca-Cola, Pepsi, candy and piñatas. Order by the case online. 1300 Capitol Trail.'
+      : 'Supermercado latino en Newark, DE, abierto para todos: frutas frescas, carnicería, mariscos, abarrotes mexicanos y latinos, Coca-Cola, Pepsi, dulces y piñatas. Pedidos por caja en línea. 1300 Capitol Trail.',
     path: '/',
     jsonLd: {
       '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -87,18 +87,18 @@ export default function Home() {
         <div className="pointer-events-none absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-mango-400/20 blur-[100px]" />
         <div className="container-x relative grid items-center gap-12 py-14 lg:grid-cols-[1.05fr_1fr] lg:py-24">
           <div className="animate-rise">
-            <span className="chip bg-white/10 px-3 py-1.5 text-mango-300 ring-1 ring-white/15"><Sparkles size={14} /> Newark, Delaware · {t('wholesale')} & {lang === 'en' ? 'retail' : 'menudeo'}</span>
+            <span className="chip bg-white/10 px-3 py-1.5 text-mango-300 ring-1 ring-white/15"><Sparkles size={14} /> Newark, Delaware · {t('openAll')}</span>
             <h1 className="mt-6 text-5xl font-extrabold leading-[.95] sm:text-6xl xl:text-7xl">
               {title[0]}<br />
               <span className="bg-gradient-to-r from-mango-300 via-zana-400 to-chile-400 bg-clip-text text-transparent">{title[1]}</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-white/75">{LK(s, 'heroSub')}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/tienda" className="btn-primary px-7 py-4 text-base">{t('shopNow')} <ArrowRight size={18} /></Link>
-              <a href={s.mapsUrl} target="_blank" rel="noreferrer" className="btn-ghost px-7 py-4 text-base"><MapPin size={18} /> {t('directions')}</a>
+              <a href={s.mapsUrl} target="_blank" rel="noreferrer" className="btn-primary px-7 py-4 text-base"><MapPin size={18} /> {t('directions')}</a>
+              <Link to="/tienda" className="btn-ghost px-7 py-4 text-base"><Package size={18} /> {t('shopNow')}</Link>
             </div>
             <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4">
-              {[['📦', t('byCase')], ['🌎', `20+ ${t('countries')}`], ['🚚', t('pickupReady')]].map(([e, l]) => (
+              {[['🛒', t('openAll')], ['🌎', `20+ ${t('countries')}`], ['📦', t('wholesale')]].map(([e, l]) => (
                 <div key={l} className="rounded-2xl bg-white/5 p-3 ring-1 ring-white/10"><dt className="text-2xl">{e}</dt><dd className="mt-1 text-xs font-semibold leading-tight text-white/75">{l}</dd></div>
               ))}
             </dl>
@@ -128,9 +128,39 @@ export default function Home() {
         </div>
       </section>
 
+      {/* DOS FORMAS DE COMPRAR */}
+      <section className="container-x pt-20">
+        <SectionHead eyebrow={t('openAll')} title={t('twoWays')} />
+        <div className="grid gap-4 md:grid-cols-2">
+          <a href={s.mapsUrl} target="_blank" rel="noreferrer" className="group relative min-h-[320px] overflow-hidden rounded-[2rem] bg-selva-900 text-white">
+            <img src={img('entrance')} alt={t('inStoreT')} loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[50%_80%] opacity-60 transition duration-700 group-hover:scale-105" />
+            <div className="absolute inset-0 bg-gradient-to-t from-selva-950 via-selva-950/50 to-transparent" />
+            <div className="relative flex h-full flex-col justify-end p-8">
+              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-mango-400 text-tinta"><Store /></span>
+              <h3 className="mt-4 text-3xl font-extrabold">{t('inStoreT')}</h3>
+              <p className="mt-2 max-w-md text-white/80">{t('inStoreD')}</p>
+              <p className="mt-4 text-sm font-semibold text-mango-300">{s.address}, {s.city}, {s.state} · {t('directions')} →</p>
+            </div>
+          </a>
+          <Link to="/tienda" className="group relative min-h-[320px] overflow-hidden rounded-[2rem] bg-chile-500 text-white">
+            <img src={img('cleaning')} alt={t('onlineT')} loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[50%_80%] opacity-35 mix-blend-multiply transition duration-700 group-hover:scale-105" />
+            <div className="absolute inset-0 bg-gradient-to-t from-chile-700 via-chile-600/60 to-transparent" />
+            <div className="relative flex h-full flex-col justify-end p-8">
+              <span className="grid h-12 w-12 place-items-center rounded-2xl bg-white text-chile-600"><Package /></span>
+              <h3 className="mt-4 text-3xl font-extrabold">{t('onlineT')}</h3>
+              <p className="mt-2 max-w-md text-white/85">{t('onlineD')}</p>
+              <ul className="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+                {[`${t('minOrder')} ${money(s.minOrder)}`, `-3% / -6% ${t('volume').toLowerCase()}`, t('pickupReady')].map((x) => <li key={x} className="flex items-center gap-1 rounded-full bg-white/15 px-3 py-1.5"><Check size={13} /> {x}</li>)}
+              </ul>
+              <p className="mt-4 text-sm font-semibold">{t('orderOnline')} →</p>
+            </div>
+          </Link>
+        </div>
+      </section>
+
       {/* CATEGORÍAS */}
       <section className="container-x py-20">
-        <SectionHead eyebrow={t('categories')} title={lang === 'en' ? 'Everything your business needs, under one roof' : 'Todo lo que tu negocio necesita, en un solo lugar'} action={<Link to="/tienda" className="btn-light">{t('seeAll')} <ArrowRight size={16} /></Link>} />
+        <SectionHead eyebrow={t('categories')} title={lang === 'en' ? 'Everything you are looking for, under one roof' : 'Todo lo que buscas, en un solo lugar'} action={<Link to="/tienda" className="btn-light">{t('seeAll')} <ArrowRight size={16} /></Link>} />
         <div className="grid auto-rows-[180px] grid-cols-2 gap-4 md:grid-cols-4">
           {categories.map((c, i) => (
             <Link key={c.id} to={`/tienda/${c.id}`} className={`group relative overflow-hidden rounded-3xl ${i === 0 ? 'col-span-2 row-span-2' : i === 1 ? 'row-span-2' : ''}`}>
@@ -207,7 +237,7 @@ export default function Home() {
         <div className="container-x">
           <h2 className="max-w-3xl text-4xl font-extrabold sm:text-5xl">{t('forWho')}</h2>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {[[Store, t('bodegas'), 'grocery'], [UtensilsCrossed, t('restaurants'), 'meat'], [PartyPopper, t('events'), 'pinatas'], [Church, t('churches'), 'bakery']].map(([Icon, l, im]) => (
+            {[[House, t('families'), 'produce2'], [Store, t('bodegas'), 'grocery'], [UtensilsCrossed, t('restaurants'), 'meat'], [PartyPopper, t('events'), 'pinatas']].map(([Icon, l, im]) => (
               <Link to="/tienda" key={l} className="group relative h-72 overflow-hidden rounded-3xl">
                 <img src={img(im)} alt={l} loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[50%_85%] opacity-70 transition duration-700 group-hover:scale-110 group-hover:opacity-90" />
                 <div className="absolute inset-0 bg-gradient-to-t from-selva-950 via-selva-950/30" />
@@ -250,9 +280,12 @@ export default function Home() {
         <div className="relative overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-selva-700 via-selva-800 to-selva-950 p-10 text-white sm:p-16">
           <img src={img('produce2')} alt="" className="absolute inset-0 h-full w-full object-cover opacity-20 mix-blend-luminosity" />
           <div className="relative max-w-2xl">
-            <h2 className="text-4xl font-extrabold sm:text-5xl">{lang === 'en' ? 'Stock your business today.' : 'Surte tu negocio hoy mismo.'}</h2>
-            <p className="mt-4 text-lg text-white/75">{lang === 'en' ? 'Send your order in minutes. We prepare it and you pick it up ready.' : 'Envía tu pedido en minutos. Lo preparamos y lo recoges listo.'}</p>
-            <Link to="/tienda" className="btn-primary mt-8 px-8 py-4 text-base">{t('shopNow')} <ArrowRight size={18} /></Link>
+            <h2 className="text-4xl font-extrabold sm:text-5xl">{t('cta2')}</h2>
+            <p className="mt-4 text-lg text-white/75">{t('cta2d')}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a href={s.mapsUrl} target="_blank" rel="noreferrer" className="btn-primary px-8 py-4 text-base"><MapPin size={18} /> {t('directions')}</a>
+              <Link to="/tienda" className="btn-ghost px-8 py-4 text-base"><Package size={18} /> {t('shopNow')}</Link>
+            </div>
           </div>
         </div>
       </section>

@@ -124,7 +124,7 @@ export const offers = [
   { id: 'o2', productId: 'p27', percent: 15, titleEs: 'Coca-Cola Mexicana', titleEn: 'Mexican Coke deal', start: iso(-1), end: iso(6), active: true },
   { id: 'o3', productId: 'p13', percent: 18, titleEs: 'Camarón para Navidad', titleEn: 'Holiday shrimp', start: iso(-1), end: iso(14), active: true },
   { id: 'o4', productId: 'p37', percent: 12, titleEs: 'Fiesta en grande', titleEn: 'Party big', start: iso(-3), end: iso(8), active: true },
-  { id: 'o5', productId: 'p42', percent: 10, titleEs: 'Limpieza al mayor', titleEn: 'Bulk cleaning', start: iso(0), end: iso(12), active: true },
+  { id: 'o5', productId: 'p42', percent: 10, titleEs: 'Limpieza por caja', titleEn: 'Cleaning by the case', start: iso(0), end: iso(12), active: true },
   { id: 'o6', productId: 'p33', percent: 15, titleEs: 'Dulce enchilado', titleEn: 'Spicy candy', start: iso(-1), end: iso(9), active: true },
 ]
 
@@ -147,17 +147,18 @@ export const settings = {
   deliveryRadius: 25,
   deliveryFee: 25,
   freeDeliveryOver: 500,
-  announceEs: '🚚 Pedidos al por mayor en línea · Recoge en tienda o entrega local en Delaware, Pennsylvania, Maryland y New Jersey',
-  announceEn: '🚚 Online wholesale orders · In-store pickup or local delivery across DE, PA, MD & NJ',
-  heroTitleEs: 'Toda Latinoamérica,\npor caja.',
-  heroTitleEn: 'All of Latin America,\nby the case.',
-  heroSubEs: 'Frutas, carnes, mariscos, abarrotes, sodas, dulces y piñatas al por mayor para tu tienda, restaurante o fiesta. Haz tu pedido en línea y recógelo listo en Newark, DE.',
-  heroSubEn: 'Produce, meats, seafood, pantry staples, sodas, candy and piñatas wholesale for your store, restaurant or party. Order online and pick it up ready in Newark, DE.',
+  announceEs: '🛒 Abiertos para todos en 1300 Capitol Trail, Newark · 📦 Nuevo: pide por caja en línea y recógelo listo',
+  announceEn: '🛒 Open to everyone at 1300 Capitol Trail, Newark · 📦 New: order by the case online and pick it up ready',
+  heroTitleEs: 'Toda Latinoamérica,\nen un solo mercado.',
+  heroTitleEn: 'All of Latin America,\nin one market.',
+  heroSubEs: 'Frutas frescas, carnicería, mariscos, panadería, abarrotes, sodas, dulces y piñatas para tu familia, con productos de todo el mundo. ¿Compras en cantidad? Pide por caja en línea y recógelo listo.',
+  heroSubEn: 'Fresh produce, butcher, seafood, bakery, pantry staples, sodas, candy and piñatas for your family, with products from all over the world. Buying in bulk? Order by the case online and pick it up ready.',
 }
 
 export const faqs = [
-  { qEs: '¿Venden al público o solo al por mayor?', qEn: 'Do you sell retail or only wholesale?', aEs: 'En la tienda de Newark vendemos al por mayor y al menudeo. En línea vendemos solo al por mayor, por caja completa.', aEn: 'At our Newark store we sell both wholesale and retail. Online we sell wholesale only, by the full case.' },
-  { qEs: '¿Hay un pedido mínimo?', qEn: 'Is there a minimum order?', aEs: 'Sí. El pedido mínimo en línea es de {min} USD. Cada producto se vende por caja.', aEn: 'Yes. The online minimum order is ${min}. Every product is sold by the case.' },
+  { qEs: '¿Cualquier persona puede comprar?', qEn: 'Can anyone shop here?', aEs: 'Sí. Somos un supermercado abierto a todo el público: en la tienda compras lo que necesites, por unidad, por libra o por docena. Además, en línea puedes hacer pedidos por caja completa (mayoreo) y recogerlos listos.', aEn: 'Yes. We are a supermarket open to everyone: in store you buy whatever you need, by the unit, by the pound or by the dozen. Online you can also order full cases (bulk) and pick them up ready.' },
+  { qEs: '¿Puedo comprar en línea por unidad?', qEn: 'Can I buy single items online?', aEs: 'En línea solo vendemos cajas completas. Para comprar por unidad o por libra, visítanos en la tienda.', aEn: 'Online we only sell full cases. To buy single items or by the pound, visit us in store.' },
+  { qEs: '¿Hay una compra mínima?', qEn: 'Is there a minimum purchase?', aEs: 'Solo en los pedidos en línea: el mínimo es de {min} USD y cada producto se vende por caja. En la tienda no hay mínimo.', aEn: 'Only for online orders: the minimum is ${min} and every product is sold by the case. In store there is no minimum.' },
   { qEs: '¿Dónde están ubicados?', qEn: 'Where are you located?', aEs: 'En 1300 Capitol Trail, Newark, DE 19711, con estacionamiento amplio.', aEn: 'At 1300 Capitol Trail, Newark, DE 19711, with plenty of parking.' },
   { qEs: '¿Hacen entregas?', qEn: 'Do you deliver?', aEs: 'Sí, entregamos en un radio de {radius} millas desde Newark. Gratis en pedidos mayores a {free} USD.', aEn: 'Yes, we deliver within {radius} miles of Newark. Free on orders over ${free}.' },
   { qEs: '¿Tienen descuentos por volumen?', qEn: 'Do you offer volume discounts?', aEs: 'Sí. Desde 5 cajas del mismo producto obtienes descuento automático, y más desde 10 cajas.', aEn: 'Yes. From 5 cases of the same product you get an automatic discount, and more from 10 cases.' },
